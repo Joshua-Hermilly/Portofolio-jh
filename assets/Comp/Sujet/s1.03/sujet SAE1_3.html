@@ -1,0 +1,482 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!-- saved from url=(0064)https://diw.iut.univ-lehavre.fr/pedago/info1/SAE_1_03/sujet.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  <title>sujet SAE1_3</title>
+  
+
+  
+  
+  </head><body><table style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; text-align: left; width: 117px; height: 39px; margin-left: 440px;" border="0" cellpadding="2" cellspacing="2"><tbody><tr><td style="vertical-align: top; background-color: rgb(102, 255, 255);"><big><big>Activité 0<a href="https://diw.iut.univ-lehavre.fr/pedago/info1/SAE_1_03/activite1.html" target="_blank"><br>
+      </a></big></big></td></tr></tbody></table><br class="Apple-interchange-newline">
+<h3>Préambule</h3>
+
+Au département informatique, le serveur d'application utilise un
+système d'exploitation Linux. C'est une distribution debian 11 (<span style="color: rgb(34, 34, 34); font-family: sans-serif; font-size: 16px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; background-color: rgb(255, 255, 255); display: inline ! important; float: none;">Bullseye</span>)
+qui y est installée. <span style="color: rgb(34, 34, 34); font-family: sans-serif; font-size: 16px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; background-color: rgb(255, 255, 255); display: inline ! important; float: none;">Bullseye</span> (dernière version de debian) est un système
+d'exploitation multi-tache/multi-utilisateurs. On se connecte sur ce
+serveur avec son identifiant/mot de passe LDAP. Chaque utilisateur
+(étudiant/enseignant) à son propre espace de travail, son "home". Un
+ensemble d'outils logiciels est mis à la disposition de chaque
+utilisateur. On est responsable de son "home" et il est judicieux
+d'organiser convenablement cet espace vital.<br>
+
+Les utilisateurs ne peuvent pas accéder aux "homes" des autres
+utilisateurs, et ils ne peuvent pas installer/désinstaller des
+logiciels. La maintenance du serveur est gérée par une administratrice
+système. Elle est la seule habilitée à effectuer l'administration du
+serveur.&nbsp; Elle&nbsp; peut créer/supprimer des utilisateurs,
+installer/désinstaller les logiciels, attribuer des quotas, faire des
+sauvegardes des "homes" utilisateurs, installer, configurer et
+maintenir le parc des ordinateurs des salles de tp, gérer le réseau
+local du département et installer les mises à jour du système, ....
+Cette super utilisatrice a un compte qu'on appelle le "root". Elle peut
+attribuer des droits spécifiques à une catégorie d'utilisateurs. Par
+exemple, les enseignants peuvent accéder aux répertoire TP des
+étudiants (seul dossier accessible pour les enseignants). <br>
+
+Il se peut, que dans le cadre d'un tp spécifique l'enseignant ait
+besoin d'installer un logiciel. L'administratrice système peut ajouter
+momentanément cet enseignant au groupe des super utilisateurs (groupe
+sudo). L'enseignant ouvre un terminal (console xterm) et installe son
+logiciel (paquet, sous linux) en utilisant obligatoirement la commande
+système sudo.<br>
+
+L'objectif de cette SAE est d'installer et d'administrer&nbsp; la même
+distribution debian<span style="color: rgb(34, 34, 34); font-family: sans-serif; font-size: 16px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; background-color: rgb(255, 255, 255); display: inline ! important; float: none;"> Bullseye</span> (11) sur un ordinateur personnel qui tourne
+sous windows 10 ou 11.<br>
+
+Le système Debian s'appelera dans ce cas le système "invité". Il est
+une simple application de windows 10 ou 11 (système "hôte").<br>
+
+Ceci est possible grâce à la virtualisation. Debian devient une machine
+virtuelle.<br>
+
+<h3>1. Qu'est-ce que la virtualisation<br>
+</h3>
+
+<h4>1.1 Virtualisation des serveurs</h4>
+
+La virtualisation des serveurs est actuellement assez répandue,
+car elle permet de faciliter l'installation, le paramétrage et
+les mises à jour du système d'exploitation du
+serveur.&nbsp; En
+contrepartie, il faut prendre garde que la
+machine physique (processeur très puissant, mémoire vive
+de grande capacité) ne tombe en panne (ne pas oublier qu'une
+panne matérielle est toujours à envisager, aussi). En
+général,
+on prend soin de dupliquer le
+matériel et l'installation des serveurs, et le basculement
+automatique sur l'équipement de secours est
+prévu en cas de panne.<br>
+
+Par exemple, corton est un
+serveur virtuel (logiciel professionnel VMWare), et il joue un
+rôle important
+pour le
+département, puisque c'est un point d"entrée du réseau pour les
+utilisateurs distants.<br>
+
+Le serveur virtuel corton est installé sur la machine physique
+di-esxi, qui est
+hôte du même réseau que corton.<br>
+
+<h4>1.2. Vitualisation d'un SE&nbsp;sur une station de travail</h4>
+
+<h4>1.2.1 L'amorçage multiple ou multi-boot : une alternative
+à la virtualisation d'un SE <br>
+</h4>
+
+L'amorçage multiple ou multiboot permet à l'utilisateur
+de choisir le
+système d'exploitation (SE) au démarrage de la machine,
+par un
+menu approprié. Mais les systèmes doivent être pré-installés
+sur des
+partitions différentes ou sur des supports matériels
+différents et prêts à l'usage.<br>
+
+Le paramétrage du multi-boot est parfois un peu délicat :
+il faut prévoir la place du second système, ou faire la
+place pour le second système, et l'installer, ce qui oblige
+à
+réaménager l'emplacement des fichiers et à
+réduire la taille de la partition contenant Windows, si on veut
+en créer une supplémentaire (partition étendue)
+pour y installer
+Linux.&nbsp;Cette opération et la configuration du sélecteur de
+choix est relativement facile.<br>
+
+Au démarrage de la machine, une fois que l'utilisateur a fait le
+choix du SE, <span style="text-decoration: underline;">seul ce dernier
+est actif</span>,&nbsp;et
+dispose pour lui seul de toutes les ressources matérielles.<br>
+
+L'installation d'un autre système (qui a aussi
+un
+intérêt pédagogique important) serait traité dans cette SAE si le temps
+le permet. On parle alors de <span style="font-weight: bold;">dual-boot</span>
+; Chaque étudiant pourrait installer un
+système sur un disque dur, et installer le sélecteur
+d'amorçage sur ce disque. <br>
+
+Si par exemple votre machine possède deux disques durs ou bien (un
+disque dur avec plusieurs partitions, ou un disque dur et une clé usb
+(10 GO ou plus), disque dur externe),
+il
+est très intéressant pour apprendre Linux d'installer un dual-boot et
+de
+disposer ainsi de deux systèmes d'exploitations Windows et Linux
+agissant
+alternativement sur la même plate-forme matérielle ; une
+partition de données sur un des disques, formatée en
+NTFS, peut être
+vue par les deux systèmes Windows et Linux, mais ils ne seront
+jamais
+simultanément actifs.<br>
+
+Le dual-boot nécessite de désactiver d'abord le Secure Boot sur
+l'interface du setup uefi accessible au démarrage de l'ordinateur.<br>
+
+<h4>1.2.2 La virtualisation est réalisée par le lancement
+d'une
+application sur le système hôte.</h4>
+
+Dans cette SAE, l'application qui effectue la virtualisation
+s'appelle Virtualbox (développée par Sun-Oracle, libre au
+téléchargement, disponible pour Linux, Windows,
+et Mac-OS X). Nous vous fournissons la dernière version qui a servi pour les
+tests. C'est celle-ci qui faut <span style="font-weight: bold;">obligatoirement</span> utiliser. Virtualbox
+peut être lancée en mode
+graphique depuis le
+système hôte, celui sur lequel vous travaillez tous les
+jours, qui est ici une distribution Windows 10 ou 11. Le système
+d'exploitation invité est une
+distribution Debian <span style="color: rgb(34, 34, 34); font-family: sans-serif; font-size: 16px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; background-color: rgb(255, 255, 255); display: inline ! important; float: none;">Bullseye</span>
+très allégée (construite tout exprès pour
+cette SAE), et
+qui contient uniquement le système de base ;
+il est mis à disposition dans un fichier d'extension .vdi.<br>
+
+Ainsi, lorsque l'application Virtualbox est lancée et que la
+machine virtuelle est démarrée, deux systèmes
+d'exploitation, le système
+hôte et le système invité, vont fonctionner
+simultanément, de façon quasiment indépendante,
+sur la même plateforme matérielle.<br>
+
+<br>
+
+Certaines ressources matérielles seront partagées
+(mémoire vive du système invité, à
+déclarer, qui sera prélevée sur celle du
+système hôte ; une partie de l'écran, une
+fenêtre principale, sera dédiée au système
+invité), d'autres seront partagées (le
+clavier, la souris, souvent le processeur ou certains coeurs du
+processeur s'il est puissant et multi-coeurs), enfin certaines
+ressources du système invité seront
+émulées. L'attribution des ressources au système
+invité doit être configurée ; savoir
+faire ce paramétrage est un des buts de cette SAE.<br>
+
+Un point important sera d'étudier comment ces deux
+systèmes indépendants prennent en charge tour à
+tour un
+périphérique qui est connecté à la machine
+physique (ici clé
+usb), comment ils peuvent partager un répertoire,&nbsp;enfin
+comment ils peuvent
+communiquer via
+le réseau virtuel établi par Virtualbox et
+paramétrable par l'utilisateur.<br>
+
+<br>
+
+Ce fonctionnement est intéressant dans un objectif
+pédagogique, car on peut ainsi&nbsp;se familiariser
+à Linux, invité sur un système hôte
+Windows, sans avoir à installer vraiment Linux, et fermer
+l'application de virtualisation lorsque l'on n'a plus besoin de
+travailler sur Linux,
+libérant ainsi toutes les ressources matérielles au profit du système
+hôte.<br>
+
+<h3 style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px;">2.
+Travail préparatoire <br>
+</h3> 
+
+<span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold;">2.1<span>&nbsp;</span></span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: 700; float: none; display: inline ! important;">Linux
+en local sous windows :</span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold;"><br>
+</span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; display: inline ! important; float: none;"></span>
+<ul style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px;">
+
+  <li><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; float: none; display: inline ! important;">Télécharger
+l'image vdi du système d'exploitation Debian </span><span style="color: rgb(34, 34, 34); font-family: sans-serif; font-size: 16px; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; background-color: rgb(255, 255, 255); display: inline ! important; float: none;">Bullseye</span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; float: none; display: inline ! important;"> (taille 1,27GO), dernière version installée sur le serveur du département, à partir du <a href="https://drive.google.com/file/d/1V90vKOXNr87ZlMNKXjFBIwoAIVFA5IPE/view?usp=sharing">lien
+suivant</a>&nbsp;&nbsp;<span> <span style="font-style: italic;"><span style="font-weight: bold;"></span></span></span></span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold; font-style: italic;"></span></li>
+</ul>
+
+<ul style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px;">
+
+  <li>Sauvegarder l'image vdi dans le répertoire&nbsp;<span style="font-weight: bold;"> c:\travail</span>. Rassembler toutes vos ressources et téléchargements dans ce répertoire<br>
+</li>
+</ul>
+
+<span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; display: inline ! important; float: none;">Vous
+disposez de l'image originale du système invité Debian Bullseye, qui sera
+modifiée par le paramétrage et les&nbsp; installations que vous
+réaliserez pendant cette SAE.</span><br>
+
+Notons que cette image originale contient le système d'exploitation
+minimum Debian&nbsp; <span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; display: inline ! important; float: none;">Bullseye </span>:
+<ul>
+
+  <ul>
+    <li>&nbsp;La connexion se fait en mode console,</li>
+    <li>le clavier est de type querty qu'il faudra paramétrer ensuite
+en azerty,<br>
+    </li>
+    <li>il n' y a que les commandes shell&nbsp; (ls, rm, cat, makdir,
+whereis, cd, ......) que vous pouvez d'ailleurs tester,<br>
+    </li>
+    <li>Il n' y a pas d'éditeur de texte graphique, mais uniquement
+deux en mode console (<span style="font-weight: bold;">vi</span> et <span style="font-weight: bold;">nano</span>). Se familiariser avec ces deux
+éditeurs en consultant la documentation sur internet,</li>
+  </ul>
+</ul>
+
+Il y a deux comptes utilisateurs qui permettent la connexion au système
+:<br>
+
+<ul>
+
+  <ul>
+    <li>un compte utilisateur normal : <span style="font-weight: bold;">debian</span>,
+mot de passe :<span style="font-weight: bold;"> reverse</span></li>
+    <li>un compte root (à utiliser avec précaution) : <span style="font-weight: bold;">root</span>, mot de passe : <span style="font-weight: bold;">toor</span><br>
+    </li>
+  </ul>
+</ul>
+
+<ul style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px;">
+
+  <li>Télécharger et installer la dernière version de <a href="https://download.virtualbox.org/virtualbox/7.0.10/VirtualBox-7.0.10-158379-Win.exe">Virtualbox (Version 7)</a>&nbsp;&nbsp;<span> <span style="font-style: italic;"><span style="font-weight: bold;"></span></span></span><span style="font-weight: bold;"> <br>
+</span></li>
+  <li>Les tests ont été menés avec cette version<span style="font-weight: bold;">.<span>&nbsp;</span></span>Si
+vous avez installé une autre version, fermer virtualbox et lancez simplement celle-ci qui
+est recommandée. Elle remplacera automatiquement l'ancienne version.</li>
+
+</ul>
+
+<span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold;"></span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; display: inline ! important; float: none;"></span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold;"></span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px;"></span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold;">2.2.
+Vérification et activation de l'option de virtualisation dans le
+bios/uefi</span><br style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px;">
+
+<ul style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px;">
+
+  <li>Ouvrir le gestionnaire de tâches de Windows, cliquer sur
+performance puis cpu et vérifier si la virtualisation est activée</li>
+  <li>Si oui, alors vous passez au<span>&nbsp;</span><span style="font-weight: bold;">3.</span></li>
+  <li>dans le cas contraire, il faut l'activer dans le bios en
+redémarrant votre pc :</li>
+  <ul>
+    <ul style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px;">
+      <li>Accéder au BIOS/UEFI à la mise sous tension de votre pc. Pour
+cela, tapoter plusieurs fois sur la touche dédiée.<span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; float: none; display: inline ! important;"></span></li>
+      <li><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; float: none; display: inline ! important;">C'est
+la touche échap ou F2 ou, .... ça dépend de votre pc (asus, dell, hp,
+...)</span></li>
+      <li>Sous paramètres avancés, chercher la rubrique virtualisation
+et vérifier que "enabled" est choisie, sinon activer cette option.</li>
+      <li>sauvegarder et quitter</li>
+      <li>sous Windows re-vérifier que la virtualisation est activée.</li>
+    </ul>
+  </ul>
+</ul>
+
+<h3>3. Paramétrage et démarrage
+du SE invité, première
+session<br>
+</h3>
+
+<span style="font-style: italic;"></span>La documentation de virtualbox
+contient toutes les informations dont vous aurez besoin pour la
+virtualisation de Debian <span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; display: inline ! important; float: none;">Bullseye</span>
+sous Windows 10. Lire uniquement les
+chapitres ou paragraphes qui vous semblent les plus adaptés (hôte
+Windows, invité Linux) en l'état de votre progression. On s'intéresse
+pour l'instant aux paragraphes qui concernent le paramétrage et le
+démarrage du système invité.<span style="font-weight: bold; font-style: italic;">
+Produire
+un mode opératoire que vous
+enrichissez au fur et à mesure de votre avancement. Prenez des captures
+d'écran que vous insérez dans ce mode opératoire. On créera un mode
+opératoire par activité, où on insérera des commentaires sur les
+difficultés rencontrées, comment vous avez résolu vos problèmes et des
+réponses aux éventuelles questions posées.</span><br><br>
+<span style="font-weight: bold; font-style: italic;">Nota béné :</span><br>
+Respecter les consignes. Lire attentivement ce qui est demandé dans
+l'ordre proposé. Pas de précipitation. On ne vous&nbsp; demande pas
+d'aller vite, mais de produire un travail de qualité. La notice
+d'utilisation et les annexes seront construits en même temps que votre
+progression. Ils seront notés. Utiliser un traitement de texte de votre
+choix.<br>
+<br>
+Télécharger <a href="https://diw.iut.univ-lehavre.fr/pedago/info1/SAE_1_03/ressources/UserManual_fr_FR.pdf" target="_blank">UserManual_fr_FR</a>
+rédigé en français et <a href="https://diw.iut.univ-lehavre.fr/pedago/info1/SAE_1_03/ressources/UserManual.pdf" target="_blank">UserManual_ver-7.0.0_BETA1</a> écrit en anglais qui
+contient les nouveautés de la version de virtualbox installée.<br>
+
+&nbsp;&nbsp; <br>
+
+<span style="font-weight: bold;">3.</span><span style="font-weight: bold;">1.</span> Lancer l'application virtualbox. <br>
+
+<span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold;"><br>
+3.</span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold;">2.</span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; display: inline ! important; float: none;"><span>
+</span>E</span>n vous aidant de la documentation ci-dessus, installer
+et paramétrer le Système Invité Debian <span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; display: inline ! important; float: none;">Bullseye</span><br>
+
+<span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold;"><br>
+3.</span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold;">3.</span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; display: inline ! important; float: none;"><span>&nbsp;</span>Se
+connecter en tant qu'utilisateur "debian" (mot de passe "reverse").
+Attention le clavier est de type querty pour l'instant.</span><br>
+
+<br>
+
+quelques touches de correspondance qwerty -&gt; azerty<br>
+
+<br>
+
+<table style="text-align: left; width: 858px; height: 52px;" border="1" cellpadding="2" cellspacing="2">
+
+  <tbody>
+    <tr>
+      <td style="vertical-align: top; text-align: center;">a &lt;-&gt; q<br>
+      </td>
+      <td style="vertical-align: top; text-align: center;">w &lt;-&gt; z<br>
+      </td>
+      <td style="vertical-align: top; text-align: center;">. -&gt; :<br>
+      </td>
+      <td style="vertical-align: top; text-align: center;"># -&gt;
+shift+3<br>
+      </td>
+      <td style="vertical-align: top; text-align: center;">: -&gt;
+shift+m<br>
+      </td>
+      <td style="vertical-align: top; text-align: center;">m -&gt; ,<br>
+      </td>
+      <td style="vertical-align: top; text-align: center;">- -&gt; )<br>
+      </td>
+      <td style="vertical-align: top; text-align: center;">/ -&gt; !<br>
+      </td>
+      <td style="vertical-align: top; text-align: center;">! -&gt;
+shift+&amp;<br>
+      </td>
+      <td style="vertical-align: top; text-align: center;">$ -&gt;
+shift+4</td>
+    </tr>
+  </tbody>
+</table>
+
+<br>
+
+<span style="font-weight: bold;"></span><br>
+- On est dans le "home" (répertoire de connexion) de l'utilisateur
+debian.&nbsp; Quels sont les fichiers/dossiers contenus dans ce
+répertoire&nbsp; y compris les fichiers cachés ?<br>
+
+- Est ce qu'il y a d'autres fichiers/dossiers dans le disque virtuel ? <br>
+
+- Lister le contenu du répertoire racine (<span style="font-weight: bold;">/</span>).
+Expliquer le rôle de chacun de ces
+répertoires/fichiers. Vous serez amener à faire des recherches
+régulières sur
+internet pour les commandes systèmes à utiliser.<br>
+
+- Pourriez vous modifier le contenu de ces répertoires (autre que le
+"home") ? Essayer de créer un répertoire dans le dossier /etc. Pourquoi ce n'est pas possible.<br>
+
+- Afficher les paramètres d'environnement de l'utilisateur debian, et expliquer leur rôle.<br>
+<br>
+
+<span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold;">3.</span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold;">5.<span>&nbsp;</span></span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; display: inline ! important; float: none;">Vérifier
+que le réseau fonctionne</span>. <span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; float: none; display: inline ! important;">Dans les locaux de l'iut, vous disposez de<span>&nbsp;</span></span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold;">ulh-wifi</span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; float: none; display: inline ! important;"><span>&nbsp;</span> et du réseau wifi<span>&nbsp;</span></span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold;">eduroam</span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; float: none; display: inline ! important;"><span> </span>. A vous de choisir, sinon vous pouvez utiliser
+le partage de connexion, si votre forfait téléphone portable le permet. Le
+paramétrage et
+les conditions d'accès à ces deux réseaux sont expliquées en suivant <a href="https://www.univ-lehavre.fr/spip.php?rubrique15">ce
+lien</a>.</span><br>
+<ul>
+  <li>Utiliser la commande <span style="font-weight: bold;">ping</span> en envoyant 4 paquets au
+serveur pédagogique corton d'adresse ip 193.48.166.6<br>
+</li>
+</ul>
+
+<span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; display: inline ! important; float: none;"><br>
+Pour administrer un SE Linux, l'utilisateur doit être "root" ou avoir
+des droits de super utilisateur (appartenir au groupe sudo).</span>&nbsp; Expliquer&nbsp; l'affichage&nbsp; obtenu avec la commande shell <span style="font-style: italic;">id</span> (man id)<br style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px;">
+<span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold;"><br>
+3.</span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold;">6.<span>&nbsp;</span></span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; display: inline ! important; float: none;">Vérifier que "debian" n'a pas ces privilèges</span> (appartenance au groupe sudo)<br>
+<br>
+<span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold;">3.</span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; font-weight: bold;">7.<span> </span></span><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; display: inline ! important; float: none;">fermer la session debian<br>
+<br><span style="font-weight: bold;">
+3.8.</span> Donner le répertoire sous Windows dans lequel est placé&nbsp; les
+informations sur votre&nbsp; machine virtuelle. Il y a des fichiers
+journaux avec l'extension .log . Expliquer les informations inscrites
+dans ces fichiers<br>
+</span><br>
+Cliquer sur le lien ci-dessous pour accéder à la première activité :<br>
+<br>
+<table style="text-align: left; width: 117px; height: 39px; margin-left: 440px;" border="0" cellpadding="2" cellspacing="2">
+  <tbody>
+    <tr>
+      <td style="vertical-align: top; background-color: rgb(102, 255, 255);"><big><big><a href="https://diw.iut.univ-lehavre.fr/pedago/info1/SAE_1_03/activite1.html" target="_blank">Activité 1</a></big></big></td>
+    </tr>
+  </tbody>
+</table>
+<br>
+
+<h1><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; display: inline ! important; float: none;"></span></h1>
+<br>
+<br>
+
+<br>
+
+<br>
+
+<span style="font-weight: bold;"></span><br>
+
+<h3><br>
+</h3>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+
+<div><div class="DL-extension-container DL-extension-bottom-left" id="DL-extension-container"></div></div></body></html>

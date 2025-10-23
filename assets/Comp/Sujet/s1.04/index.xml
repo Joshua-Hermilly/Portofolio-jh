@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<?xml-stylesheet type="text/xsl" href="../../css/sae.xsl"?>
+
+<document>
+
+
+   <propriete repertoireRac="../../" style="C6" />
+
+
+	<!-- *************************** -->
+	<!--         COMPETENCE          -->
+	<!-- *************************** -->
+
+
+	<competence>
+
+		<!-- - - - - - - - - - - - - - - - -->
+		<!--          numero               -->
+		<!-- - - - - - - - - - - - - - - - -->
+		<numero> 6 </numero>
+
+
+		<!-- - - - - - - - - - - - - - - - -->
+		<!--          titre                -->
+		<!-- - - - - - - - - - - - - - - - -->
+		<titre>
+			Travailler dans une équipe informatique 
+		</titre>
+
+
+		<!-- - - - - - - - - - - - - - - - -->
+		<!--        descriptif             -->
+		<!-- - - - - - - - - - - - - - - - -->
+		<descriptif>
+			Acquérir, développer et exploiter les aptitudes
+			nécessaires pour travailler efficacement dans une équipe
+		   informatique.
+		</descriptif>
+
+
+		<!-- - - - - - - - - - - - - - - - -->
+		<!--  Composantes Essentielles     -->
+		<!-- - - - - - - - - - - - - - - - -->
+
+		<composantes_essentielles>
+ 			
+			<composante>
+				en inscrivant sa démarche au sein d’une équipe pluridisciplinaire	
+			</composante>
+
+			<composante>
+				en accompagnant la mise en œuvre des évolutions informatiques
+			</composante>
+			
+			<composante>
+				en veillant au respect des contraintes réglementaires et législatives
+			</composante>
+			
+			<composante>
+				en développant une communication efficace et collaborative
+			</composante>
+			
+		</composantes_essentielles>
+
+
+
+		<!-- - - - - - - - - - - - - - - - -->
+		<!--   Apprentissages Critiques    -->
+		<!-- - - - - - - - - - - - - - - - -->
+
+		<apprentissages_critiques>
+		
+			<apprentissage>
+				AC1 Appréhender l’écosystème numérique
+			</apprentissage>
+			
+			<apprentissage>
+				<desact>AC2 Découvrir les aptitudes requises selon les différents secteurs informatiques</desact>
+			</apprentissage>
+			
+			<apprentissage>
+				<desact>AC3 Identifier les statuts, les fonctions et les rôles de chaque membre d’une équipe pluridisciplinaire</desact>
+			</apprentissage>
+			
+			<apprentissage>
+				<desact>AC4 Acquérir les compétences interpersonnelles pour travailler en équipe</desact>
+			</apprentissage>
+			
+			
+		</apprentissages_critiques>
+
+	</competence>
+
+
+
+	<!-- *************************** -->
+	<!--            SAE              -->
+	<!-- *************************** -->
+	<sae>
+		<numero>1.06</numero>
+		
+		<titre>Découverte de l'environnement économique et écologique</titre>
+	
+		<responsable>
+			M. Laffeach	
+		</responsable>
+		
+		<intervenants>
+			M. Guinand, M. Laffeach, Mme Nivet	
+		</intervenants>
+		
+		<descriptif>
+			Il s'agit d'effectuer une présentation numérique du positionnement économique ou écologique de l'entreprise.<br /><br />
+			
+			Les productions :<br />
+			– Positionnement de l'entreprise<br />
+			– Documents numériques<br /><br />
+			
+			Effectifs :<br />
+			Équipes de X étudiants<br />
+		</descriptif>
+		
+		<problematique>
+			
+		</problematique>
+		
+		<evaluation>
+			
+		</evaluation>
+		
+		<sujet>
+			<lien fichier="./ressources/sujet.pdf" texte="le sujet" />
+		</sujet>
+		
+		<ressources>
+			
+			
+		</ressources>
+	
+		
+	</sae>
+
+</document>

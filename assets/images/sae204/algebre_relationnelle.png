@@ -1,0 +1,8 @@
+Image saved from attachment showing algebraic operations:
+1 - R1 = π[nomCompetition]([année(dateDebut) = 2025](competition))
+2 - R2 = π[nomStation, pays]([altitude > 2500](station))
+3 - R3 = π[nomSkieur, prenomSkieur]([nationalite = 'Suisse'](skieur))
+4 - R4 = π[nomStation, altitude, pays]([nomCompetition = 'Coupe d'Europe 2023-2024'] (competition) ⋈ (lieu ⋈ station))
+5 - R5 = π[nomSkieur, prenomSkieur, rang]([nationalite = 'Autrichien' ∧ nomCompetition = 'Saalbach-2025'] ((skieur ⋈ classement) ⋈ competition))
+6 - R6 = π[nomStation, altitude, pays](station) – π[nomStation, altitude, pays](station ⋈ lieu)
+7 - R7 = π[nomSkieur, prenomSkieur, nationalite]([count(distinct idCompt) = competition](skieur ⋈ classement))

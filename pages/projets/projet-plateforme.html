@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu de Plateforme - Aventure Java</title>
+    <link rel="stylesheet" href="../../assets/css/projet-plateforme.css">
+</head>
+<body class="page-projet-plateforme">
+    <!-- ================================ HEADER ================================ -->
+    <header class="main-header">
+        <h1 class="page-title">Jeu de Plateforme - Aventure Java</h1>
+        <nav class="main-navigation">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="../../index.html" class="nav-link">Accueil</a></li>
+                <li class="nav-item"><a href="#projet" class="nav-link">Projet</a></li>
+                <li class="nav-item"><a href="#fonctionnalites" class="nav-link">Fonctionnalités</a></li>
+                <li class="nav-item"><a href="#technologies" class="nav-link">Technologies</a></li>
+                <li class="nav-item"><a href="#realisations" class="nav-link">Réalisations</a></li>
+                <li class="nav-item"><a href="#demo" class="nav-link">Démonstration</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================================ MAIN CONTENT ================================ -->
+    <main class="main-content">
+        <!-- ================================ PROJET SECTION ================================ -->
+        <section id="projet" class="section">
+            <div class="section-container">
+                <h2 class="section-title">Présentation du Projet</h2>
+                
+                <article class="projet-card">
+                    <div class="card-header">
+                        <h3 class="card-title">🎮 Jeu de Plateforme - Aventure Java</h3>
+                        <div class="card-subtitle">SAE Exercice n°5 - Projet Universitaire</div>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            <strong>Jeu de Plateforme</strong> est un projet de développement d'un jeu d'aventure 2D en Java 
+                            utilisant des sprites 52x52 pixels. Cette application implémente une architecture MVC robuste 
+                            avec un moteur de jeu personnalisé pour gérer les déplacements, collisions et mécaniques de gameplay.
+                        </p>
+                        <p>
+                            Le joueur contrôle un personnage qui peut se déplacer, grimper aux échelles, chuter avec un parapluie, 
+                            ramasser des clés et ouvrir des portes pour progresser à travers différents niveaux avec des thèmes visuels personnalisables.
+                        </p>
+                        
+                        <div class="tech-tags">
+                            <span class="tech-tag">Java Swing (donnée)</span>
+                            <span class="tech-tag">Architecture MVC</span>
+                            <span class="tech-tag">Moteur de Jeu 2D</span>
+                            <span class="tech-tag">Sprites & Animation</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <div class="projet-grid">
+                    <div class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">🎯 Objectifs</h3>
+                        </div>
+                        <div class="card-content">
+                            <ul>
+                                <li>Développer un jeu de plateforme complet en Java</li>
+                                <li>Implémenter une architecture MVC claire</li>
+                                <li>Créer un moteur physique basique</li>
+                                <li>Gérer les événements et animations temps réel</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">📊 Informations</h3>
+                        </div>
+                        <div class="card-content">
+                            <div class="info-grid">
+                                <div class="info-item">
+                                    <span class="info-label">Type</span>
+                                    <span class="info-value">Jeu de plateforme 2D</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Durée</span>
+                                    <span class="info-value">5 jours de développement</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Langage</span>
+                                    <span class="info-value">Java</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">Contexte</span>
+                                    <span class="info-value">SAE - Exercice apprentissage universitaire</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================ FONCTIONNALITÉS SECTION ================================ -->
+        <section id="fonctionnalites" class="section">
+            <div class="section-container">
+                <h2 class="section-title">Fonctionnalités du Jeu</h2>
+                
+                <div class="projet-grid">
+                    <div class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">🚶 Déplacements Avancés</h3>
+                        </div>
+                        <div class="card-content">
+                            <ul>
+                                <li>Mouvements directionnels avec orientation du personnage</li>
+                                <li>Gestion des états intermédiaires d'animation</li>
+                                <li>Logique de retournement avant déplacement</li>
+                                <li>Détection de collision avec le terrain</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">🪜 Système d'Échelles</h3>
+                        </div>
+                        <div class="card-content">
+                            <ul>
+                                <li>Montée et descente sur les échelles</li>
+                                <li>Arrêt automatique sur les barreaux d'échelle</li>
+                                <li>Interaction exclusive sol/échelle par case</li>
+                                <li>Animation de grimpe fluide</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">🪂 Gestion de la Chute</h3>
+                        </div>
+                        <div class="card-content">
+                            <ul>
+                                <li>Chute manuelle avec déploiement de parapluie</li>
+                                <li>Chute automatique instantanée (Étape 2)</li>
+                                <li>Chute progressive avec animations (Étape 3)</li>
+                                <li>Atterrissage sur sol ou échelle</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">🗝️ Système Clés/Portes</h3>
+                        </div>
+                        <div class="card-content">
+                            <ul>
+                                <li>Ramassage de clés colorées (a, b, c...)</li>
+                                <li>Ouverture de portes correspondantes (A, B, C...)</li>
+                                <li>Disparition automatique des portes ouvertes</li>
+                                <li>Interaction de proximité</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">🌟 Fonctionnalités Avancées</h3>
+                        </div>
+                        <div class="card-content">
+                            <ul>
+                                <li>Mode pénombre avec vision limitée</li>
+                                <li>Interrupteur d'éclairage (^)</li>
+                                <li>Système de sauts avec Ctrl</li>
+                                <li>Progression par niveaux avec sortie (@)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================ TECHNOLOGIES SECTION ================================ -->
+        <section id="technologies" class="section">
+            <div class="section-container">
+                <h2 class="section-title">Technologies et Architecture</h2>
+                
+                <article class="projet-card">
+                    <div class="card-header">
+                        <h3 class="card-title">🛠️ Stack Technologique</h3>
+                    </div>
+                    <div class="card-content">
+                        <div class="tech-highlight-grid">
+                            <div class="tech-highlight">
+                                <span class="tech-icon">☕</span>
+                                <div class="tech-info">
+                                    <h4>Java SE 11+</h4>
+                                    <p>Langage principal avec programmation orientée objet</p>
+                                </div>
+                            </div>
+                            <div class="tech-highlight">
+                                <span class="tech-icon">🖼️</span>
+                                <div class="tech-info">
+                                    <h4>Swing & AWT</h4>
+                                    <p>Interface graphique native avec rendu sprites 52x52</p>
+                                </div>
+                            </div>
+                            <div class="tech-highlight">
+                                <span class="tech-icon">🏗️</span>
+                                <div class="tech-info">
+                                    <h4>Architecture MVC</h4>
+                                    <p>Séparation claire des responsabilités</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                
+                <div class="projet-grid">
+                    <div class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">🎮 Couche Contrôleur</h3>
+                            <div class="card-subtitle">Moteur de Jeu</div>
+                        </div>
+                        <div class="card-content">
+                            <ul>
+                                <li><strong>Moteur de jeu</strong> - Logique centrale du gameplay</li>
+                                <li><strong>Gestion des mouvements</strong> - Déplacements et orientations</li>
+                                <li><strong>Détection collisions</strong> - Physique de base</li>
+                                <li><strong>États du personnage</strong> - Machine à états</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">🗺️ Couche Métier</h3>
+                            <div class="card-subtitle">Données du Jeu</div>
+                        </div>
+                        <div class="card-content">
+                            <ul>
+                                <li><strong>Modèle de terrain</strong> - Grille de jeu 2D</li>
+                                <li><strong>Éléments interactifs</strong> - Clés, portes, échelles</li>
+                                <li><strong>État du joueur</strong> - Position, inventaire, progression</li>
+                                <li><strong>Chargement dynamique</strong> - Fichiers de niveaux</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">🗺️ Format des Niveaux</h3>
+                            <div class="card-subtitle">Structure des fichiers .data</div>
+                        </div>
+                        <div class="card-content">
+                            <p>Structure ASCII des fichiers de niveau avec symboles spéciaux :</p>
+                            <div class="level-example">
+                                <div class="code-block">
+                                    <pre>===============
+=   a    #    =
+= ====== # A  =
+=        #    =
+=   +    ##### 
+=  ===      B =
+=   b        @=
+===============</pre>
+                                </div>
+                                <div class="legend-grid">
+                                    <div class="legend-item"><span class="symbol">=</span> Sol/Plateforme</div>
+                                    <div class="legend-item"><span class="symbol">#</span> Échelle</div>
+                                    <div class="legend-item"><span class="symbol">+</span> Position initiale</div>
+                                    <div class="legend-item"><span class="symbol">@</span> Sortie du niveau</div>
+                                    <div class="legend-item"><span class="symbol">a,b,c</span> Clés colorées</div>
+                                    <div class="legend-item"><span class="symbol">A,B,C</span> Portes correspondantes</div>
+                                    <div class="legend-item"><span class="symbol">?</span> Caisse poussable</div>
+                                    <div class="legend-item"><span class="symbol">^</span> Interrupteur lumière</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================ RÉALISATIONS SECTION ================================ -->
+        <section id="realisations" class="section">
+            <div class="section-container">
+                <h2 class="section-title">Réalisations Techniques</h2>
+                
+                <div class="projet-grid">
+                    <div class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">🖼️ Méthode setImage()</h3>
+                            <div class="card-subtitle">Gestion des Images de Plateau</div>
+                        </div>
+                        <div class="card-content">
+                            <p>Implémentation pour charger et définir l'image de fond du plateau de jeu :</p>
+                            
+                            <div class="gallery-item">
+                                <img src="../../assets/images/plateforme/vue_code_setImage.png" alt="Code de la méthode setImage" class="gallery-image">
+                                <div class="gallery-caption">
+                                    <h4>Fonctionnalités de cette méthode :</h4>
+                                    <ul>
+                                        <li><strong>Gestion des sprites :</strong> Détermine le sprite à mettre e couche 0</li>
+                                        <li><strong>Gestion du personnage :</strong> Positionne le personnage en couche 1 à sa position</li> 	
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">🏗️ Méthode initPlateforme()</h3>
+                            <div class="card-subtitle">Initialisation du Jeu</div>
+                        </div>
+                        <div class="card-content">
+                            <p>Configuration et mise en place des éléments de base du plateau :</p>
+                            
+                            <div class="gallery-item">
+                                <img src="../../assets/images/plateforme/vue_code_initPlateforme.png" alt="Code de la méthode initPlateforme" class="gallery-image">
+                                <div class="gallery-caption">
+                                    <h4>Responsabilités de l'initialisation :</h4>
+                                    <ul>
+                                        <li><strong>Configuration du terrain :</strong> Mise en place de la grille de jeu</li>
+                                        <li><strong>Positionnement initial :</strong> Placement du personnage au départ</li>
+                                        <li><strong>Chargement des ressources :</strong> Images et sprites nécessaires</li>
+                                        <li><strong>État de jeu :</strong> Initialisation des variables globales</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">👟 Méthode delacer()</h3>
+                            <div class="card-subtitle">Système de Déplacement</div>
+                        </div>
+                        <div class="card-content">
+                            <p>Logique avancée pour les mouvements du personnage avec orientation :</p>
+                            
+                            <div class="gallery-item">
+                                <img src="../../assets/images/plateforme/vue_code_delacer.png" alt="Code de la méthode delacer" class="gallery-image">
+                                <div class="gallery-caption">
+                                    <h4>Mécanismes de déplacement :</h4>
+                                    <ul>
+                                        <li><strong>Validation de mouvement :</strong> Vérification des collisions</li>
+                                        <li><strong>Animation fluide :</strong> États intermédiaires pour un rendu naturel</li>
+                                        <li><strong>Contrôles réactifs :</strong> Gestion précise des entrées clavier</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                
+        </section>
+
+        <!-- ================================ DEMO SECTION ================================ -->
+        <section id="demo" class="section">
+            <div class="section-container">
+                <h2 class="section-title">🎮 Démonstration du Jeu</h2>
+                
+                <article class="projet-card">
+                    <div class="card-header">
+                        <h3 class="card-title">🖼️ Captures d'Écran du Jeu</h3>
+                    </div>
+                    <div class="card-content">
+                        <div class="gallery-grid">
+                            <div class="gallery-item">
+                                <img src="../../assets/images/plateforme/vue1.png" alt="Interface principale du jeu de plateforme" class="gallery-image">
+                                <div class="gallery-caption">
+                                    <h4>🎮 Interface Principale</h4>
+                                    <p>Vue d'ensemble du niveau avec personnage, échelles et éléments interactifs</p>
+                                </div>
+                            </div>
+                            
+                            <div class="gallery-item">
+                                <img src="../../assets/images/plateforme/vue2.png" alt="Gameplay avec système clés-portes" class="gallery-image">
+                                <div class="gallery-caption">
+                                    <h4>🗝️ Système Clés et Portes</h4>
+                                    <p>Démonstration du mécanisme de collecte de clés et ouverture de portes</p>
+                                </div>
+                            </div>
+                            
+                            <div class="gallery-item">
+                                <img src="../../assets/images/plateforme/vue3.png" alt="Progression dans les niveaux" class="gallery-image">
+                                <div class="gallery-caption">
+                                    <h4>🚀 Progression et Niveaux</h4>
+                                    <p>Navigation avancée avec chute, parapluie et mécaniques de plateforme</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                
+                <div class="projet-grid">
+                    <div class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">🎮 Contrôles</h3>
+                        </div>
+                        <div class="card-content">
+                            <div class="controls-grid">
+                                <div class="control-item">
+                                    <kbd>←</kbd><kbd>→</kbd>
+                                    <span>Déplacement horizontal</span>
+                                </div>
+                                <div class="control-item">
+                                    <kbd>↑</kbd><kbd>↓</kbd>
+                                    <span>Montée/Descente échelles</span>
+                                </div>
+                                <div class="control-item">
+                                    <kbd>Ctrl</kbd>
+                                    <span>Saut et parapluie</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">🌙 Mode Pénombre</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>Vision limitée à 3 cases autour du personnage jusqu'à trouver l'interrupteur (^).</p>
+                            <div class="visibility-demo">
+                                <div class="dark-grid">
+                                    <span class="visible">◯</span><span class="visible">◯</span><span class="visible">◯</span><br>
+                                    <span class="visible">◯</span><span class="player">🧑</span><span class="visible">◯</span><br>
+                                    <span class="visible">◯</span><span class="visible">◯</span><span class="visible">◯</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">🦘 Système de Sauts</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>Combinaison Ctrl + flèches directionnelles pour effectuer des sauts.</p>
+                            <div class="jump-demo">
+                                <code>Ctrl + → : Saut diagonal</code><br>
+                                <code>Ctrl seul : Saut vertical</code>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <article class="projet-card">
+                    <div class="card-header">
+                        <h3 class="card-title">📚 Apprentissages et Défis</h3>
+                    </div>
+                    <div class="card-content">
+                        <div class="learning-grid">
+                            <div class="learning-item">
+                                <h4>🔧 Défis Techniques Relevés</h4>
+                                <ul>
+                                    <li><strong>Gestion des états d'animation :</strong> Machine à états pour transitions fluides</li>
+                                    <li><strong>Moteur de physique simple :</strong> Logique de gravité et collision</li>
+                                    <li><strong>Architecture MVC complexe :</strong> Séparation logique métier/affichage</li>
+                                    <li><strong>Optimisation du rendu :</strong> Gestion efficace des repaints</li>
+                                </ul>
+                            </div>
+                            <div class="learning-item">
+                                <h4>🎯 Compétences Acquises</h4>
+                                <ul>
+                                    <li><strong>Développement de jeux 2D :</strong> Concepts fondamentaux du game design</li>
+                                    <li><strong>Algorithmique appliquée :</strong> Détection de collision</li>
+                                    <li><strong>Extensibilité :</strong> Code modulaire pour nouvelles fonctionnalités</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================================ FOOTER ================================ -->
+    <footer class="main-footer">
+        <p>&copy; 2025 HERMILLY Joshua - Portfolio. <a href="../../index.html" class="footer-link">Retour à l'accueil</a></p>
+    </footer>
+</body>
+</html>

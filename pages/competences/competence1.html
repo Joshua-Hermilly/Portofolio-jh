@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                                                
+    <!-- ================================ -->
+    <!--           STYLESHEETS            -->
+    <!-- ================================ -->
+    <link rel="stylesheet" href="../../assets/css/competences.css">
+</head>
+<body class="competence1">
+    
+    <!-- Lightbox sera ajoutée automatiquement par JavaScript -->
+    
+    <!-- ================================ HEADER ================================ -->
+    <header class="main-header">
+        <h1 class="page-title">C1 - Développement d'application</h1>
+        <nav class="main-navigation">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="../../index.html" class="nav-link">Accueil</a></li>
+                <li class="nav-item"><a href="#competence" class="nav-link">Compétence</a></li>
+                <li class="nav-item"><a href="#acquisitions" class="nav-link">Mes Acquisitions</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================================ MAIN CONTENT ================================ -->
+    <main class="main-content">
+        <!-- ================================ COMPETENCE SECTION ================================ -->
+        <section id="competence" class="section competence-section">
+            <div class="section-container">
+                <h2 class="section-title">C1 - Réaliser un développement d'application</h2>
+                
+                <article class="competence-overview-article competence-card">
+                    <!-- Section Description -->
+                    <section class="description-section">
+                        <h3 class="section-subtitle">Description</h3>
+                        <div class="section-content">
+                            <p>
+                                Cette compétence vise à développer des applications informatiques simples en respectant les besoins du client et les bonnes pratiques de développement.
+                            </p>
+                        </div>
+                    </section>
+
+                    <!-- Section Composantes Essentielles -->
+                    <section class="composantes-section">
+                        <h3 class="section-subtitle">Composantes Essentielles</h3>
+                        <div class="section-content">
+                            <ul class="composantes-list">
+                                <li>en expliquant et communiquant l'avancée au client et aux utilisateurs</li>
+                                <li>en précisant et en respectant les besoins décrits par le client</li>
+                                <li>en appliquant les principes algorithmiques</li>
+                                <li>en veillant à la qualité du code et à sa documentation</li>
+                                <li>en respectant la législation, les normes professionnelles et les enjeux sociétaux</li>
+                                <li>en choisissant les ressources techniques appropriées</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <!-- Section Apprentissages Critiques -->
+                    <section class="apprentissages-section">
+                        <h3 class="section-subtitle">Apprentissages Critiques</h3>
+                        <div class="section-content">
+                            <ul class="apprentissages-list">
+                                <li><strong>AC1</strong> Implémenter des conceptions simples</li>
+                                <li><strong>AC2</strong> Élaborer des conceptions simples</li>
+                                <li><strong>AC3</strong> Faire des essais et évaluer leurs résultats en regard des spécifications</li>
+                                <li><strong>AC4</strong> Développer des interfaces utilisateurs</li>
+                            </ul>
+                        </div>
+                    </section>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================================ ACQUISITIONS SECTION ================================ -->
+        <section id="acquisitions" class="section acquisitions-section">
+            <div class="section-container">
+                <h2 class="section-title">Mes Acquisitions</h2>
+                <p class="acquisitions-intro section-intro">
+                    Voici comment j'ai développé et acquis cette compétence à travers mes projets et expériences :
+                </p>
+                
+                <!-- ACQUISITION 1 : AC1 - Implémenter des conceptions simples -->
+                <article class="acquisition-item ds-project-card">
+                    <div class="ds-project-container">
+                        <!-- TITRE -->
+                        <div class="ds-title-section">
+                            <h3 class="ds-title">Implémentation d'un système de gestion territoriale - Valderia</h3>
+                        </div>
+
+                        <!-- DESCRIPTION -->
+                        <div class="ds-description-section">
+                            <div class="ds-description-content">
+                                <p>
+                                    <strong>Contexte :</strong> Développement d'une application Java de gestion territoriale pour le royaume fictif de Valderia lors d'un devoir surveillé. 
+                                    L'objectif était d'implémenter un programme orienté objet respectant un diagramme de classes fourni.
+                                </p>
+                                <p>
+                                    <strong>Réalisation :</strong> J'ai conçu et implémenté un système complet avec 5 classes principales (Province, Territoire, Valderia, IhmCui, Controleur) 
+                                    permettant la gestion des provinces et territoires, l'affichage de données statistiques, et la génération de rapports HTML.
+                                </p>
+                            </div>
+                        </div>
+
+                         <!-- Diagramme de classes -->
+                            <div class="ds-images-content">
+                                <div class="ds-image-container">
+                                    <img src="../../assets/images/ds-dev4/D732140E-4D24-4C97-8224-1BAB892CC523.png" 
+                                         alt="Diagramme de classes UML" 
+                                         class="ds-diagram-image"
+                                         onclick="openLightbox(this)">
+                                </div>
+                                <div class="ds-pdf-actions">
+                                    <a href="../../assets/images/ds-dev4/sujet.pdf" 
+                                       target="_blank" 
+                                       class="ds-pdf-button">
+                                        VOIR SUJET [PDF]
+                                    </a>
+                                    <a href="../../assets/images/ds-dev4/diagramme_de_classes.pdf" 
+                                       target="_blank" 
+                                       class="ds-pdf-button">
+                                         VOIR DIAGRAMME [PDF]
+                                    </a>
+                                </div>
+                            </div>
+
+                        <!-- CODES -->
+                        <div class="ds-images-section">
+                            <h4 style="text-align: center; color: var(--competence-dark); margin-bottom: 1.5rem;">💻Codes </h4>
+
+                            <!-- Image Territoire -->
+                            <div style="margin-bottom: 2rem;">
+                                <h5 style="color: var(--competence-color); margin-bottom: 1rem;">Classe Territoire</h5>
+                                <div style="display: flex; justify-content: center; margin-bottom: 1rem;">
+                                    <div>
+                                        <img src="../../assets/images/ds-dev4/territoire.png" 
+                                             alt="Classe Territoire" 
+                                             style="width: 100%; max-width: 800px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                                        <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Structure de la classe Territoire</p>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <!-- Image Provice -->
+                            <div style="margin-bottom: 2rem;">
+                                <h5 style="color: var(--competence-color); margin-bottom: 1rem;">Classe Province</h5>
+                                <div style="display: flex; justify-content: center; margin-bottom: 1rem;">
+                                    <div>
+                                        <img src="../../assets/images/ds-dev4/province.png" 
+                                             alt="Classe Province" 
+                                             style="width: 100%; max-width: 800px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                                        <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Structure de la classe Province</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ACQUISITION 2 : AC2 - Élaborer des conceptions simples -->
+                <article class="acquisition-item ds-project-card">
+                    <div class="ds-project-container">
+                        <!-- TITRE -->
+                        <div class="ds-title-section">
+                            <h3 class="ds-title">Conception d'un système d'héritage - TP Développement</h3>
+                        </div>
+
+                        <!-- DESCRIPTION -->
+                        <div class="ds-description-section">
+                            <div class="ds-description-content">
+                                <p>
+                                    <strong>Contexte :</strong> Travaux pratiques de développement orienté objet nécessitant la conception et l'implémentation 
+                                    d'un système d'héritage complexe. L'objectif était de concevoir une hiérarchie de classes respectant les principes 
+                                    de l'héritage et de la programmation orientée objet.
+                                </p>
+                                <p>
+                                    <strong>Réalisation :</strong> J'ai conçu et élaboré un diagramme d'héritage complet puis implémenté les classes 
+                                    correspondantes (Vehicule, Motrice, Voiture, Wagon) en respectant les relations de spécialisation et les bonnes pratiques 
+                                    de conception orientée objet.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Énoncé du TP -->
+                        <div class="ds-images-content">
+                            <h4 style="text-align: center; color: var(--competence-dark); margin-bottom: 1.5rem;">📋 Énoncé du TP</h4>
+                            <div style="display: flex; justify-content: center; margin-bottom: 2rem;">
+                                <div>
+                                    <img src="../../assets/images/tp10-dev/Enonce.png" 
+                                         alt="Énoncé du TP" 
+                                         style="width: 100%; max-width: 800px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: pointer;"
+                                         onclick="openLightbox(this)">
+                                    <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Énoncé du TP - Cliquer pour agrandir</p>
+                                </div>
+                            </div>
+                            <div class="ds-pdf-actions" style="text-align: center;">
+                                <a href="https://diw.iut.univ-lehavre.fr/pedago/info1/R2_01_Dev_Objet/tp/tp10/tp10.xml" 
+                                   target="_blank" 
+                                   class="ds-pdf-button">
+                                    VOIR SUJET COMPLET [WEB]
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Diagramme d'héritage -->
+                        <div class="ds-images-content">
+                            <h4 style="text-align: center; color: var(--competence-dark); margin-bottom: 1.5rem;">🏗️ Diagramme d'héritage UML</h4>
+                            <div class="ds-image-container">
+                                <img src="../../assets/images/tp10-dev/diagramme_heritage.png" 
+                                     alt="Diagramme d'héritage UML" 
+                                     class="ds-diagram-image"
+                                     onclick="openLightbox(this)">
+                                <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Diagramme d'héritage - Cliquer pour agrandir</p>
+                            </div>
+                        </div>
+
+                        <!-- CODES -->
+                        <div class="ds-images-section">
+                            <h4 style="text-align: center; color: var(--competence-dark); margin-bottom: 1.5rem;">💻 Classes implémentées</h4>
+
+                            <!-- Classe Vehicule (classe mère) -->
+                            <div style="margin-bottom: 2rem;">
+                                <h5 style="color: var(--competence-color); margin-bottom: 1rem;">Classe Vehicule (classe mère)</h5>
+                                <div style="display: flex; justify-content: center; margin-bottom: 1rem;">
+                                    <div>
+                                        <img src="../../assets/images/tp10-dev/Vehicule.png" 
+                                             alt="Classe Vehicule" 
+                                             style="width: 100%; max-width: 800px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                                        <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Classe abstraite Vehicule - Base de la hiérarchie</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Classe Motrice -->
+                            <div style="margin-bottom: 2rem;">
+                                <h5 style="color: var(--competence-color); margin-bottom: 1rem;">Classe Motrice</h5>
+                                <div style="display: flex; justify-content: center; margin-bottom: 1rem;">
+                                    <div>
+                                        <img src="../../assets/images/tp10-dev/Motrice.png" 
+                                             alt="Classe Motrice" 
+                                             style="width: 100%; max-width: 800px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                                        <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Classe Motrice - Véhicule motorisé</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Classe Voiture -->
+                            <div style="margin-bottom: 2rem;">
+                                <h5 style="color: var(--competence-color); margin-bottom: 1rem;">Classe Voiture</h5>
+                                <div style="display: flex; justify-content: center; margin-bottom: 1rem;">
+                                    <div>
+                                        <img src="../../assets/images/tp10-dev/Voiture.png" 
+                                             alt="Classe Voiture" 
+                                             style="width: 100%; max-width: 800px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                                        <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Classe Voiture - Spécialisation de Motrice</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Classe Wagon -->
+                            <div style="margin-bottom: 2rem;">
+                                <h5 style="color: var(--competence-color); margin-bottom: 1rem;">Classe Wagon</h5>
+                                <div style="display: flex; justify-content: center; margin-bottom: 1rem;">
+                                    <div>
+                                        <img src="../../assets/images/tp10-dev/Wagon.png" 
+                                             alt="Classe Wagon" 
+                                             style="width: 100%; max-width: 800px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                                        <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Classe Wagon - Véhicule non motorisé</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </article>
+
+                <!-- ACQUISITION 3 : AC3 - Développer des interfaces utilisateurs -->
+                <article class="acquisition-item ds-project-card">
+                    <div class="ds-project-container">
+                        <!-- TITRE -->
+                        <div class="ds-title-section">
+                            <h3 class="ds-title">Développement d'une interface de jeu - Projet Plateforme</h3>
+                        </div>
+
+                        <!-- DESCRIPTION -->
+                        <div class="ds-description-section">
+                            <div class="ds-description-content">
+                                <p>
+                                    <strong>Contexte :</strong> Développement d'un jeu de plateforme avec interface graphique interactive. 
+                                    L'objectif était de créer une interface utilisateur intuitive et ergonomique, respectant les bonnes pratiques 
+                                    de développement d'interfaces et d'expérience utilisateur.
+                                </p>
+                                <p>
+                                    <strong>Réalisation :</strong> J'ai conçu et implémenté une interface complète avec gestion des déplacements, 
+                                    interactions utilisateur, affichage graphique et logique de jeu. Le projet met l'accent sur la qualité du code, 
+                                    la lisibilité et la maintenabilité du système.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Lien vers le projet -->
+                        <div class="ds-images-content">
+                            <div class="ds-pdf-actions" style="text-align: center; margin-bottom: 2rem;">
+                                <a href="../projets/projet-plateforme.html" 
+                                   target="_blank" 
+                                   class="ds-pdf-button">
+                                    VOIR PROJET COMPLET
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Version initiale - Code brouillon -->
+                        <div class="ds-images-content">
+                            <h4 style="text-align: center; color: var(--competence-dark); margin-bottom: 1.5rem;">📝 Version initiale</h4>
+                            <div style="display: flex; justify-content: center; gap: 0.5rem; margin-bottom: 2rem; flex-wrap: nowrap;">
+                                <div style="flex: 1; max-width: 700px;">
+                                    <img src="../../assets/images/plateforme/deplacer_bof.png" 
+                                         alt="Code brouillon - partie 1" 
+                                         style="width: 100%; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: pointer;"
+                                         onclick="openLightbox(this)">
+                                    <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem;"> Code initial </p>
+                                </div>
+                        </div>
+
+                        <!-- Version améliorée -->
+                        <div class="ds-images-content">
+                            <h4 style="text-align: center; color: var(--competence-dark); margin-bottom: 1.5rem;">🔧 Version améliorée </h4>
+                            <div style="display: flex; justify-content: center; margin-bottom: 2rem;">
+                                <div>
+                                    <img src="../../assets/images/plateforme/deplacer_C1.png" 
+                                         alt="Code amélioré - méthode déplacer" 
+                                         style="width: 100%; max-width: 900px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: pointer;"
+                                         onclick="openLightbox(this)">
+                                    <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Code restructuré et optimisé</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Version finale propre -->
+                        <div class="ds-images-content">
+                            <h4 style="text-align: center; color: var(--competence-dark); margin-bottom: 1.5rem;">✨ Version finale - Code de qualité</h4>
+                            <div style="display: flex; justify-content: center; margin-bottom: 2rem;">
+                                <div>
+                                    <img src="../../assets/images/plateforme/vue_code_delacer.png" 
+                                         alt="Code final propre - méthode déplacer" 
+                                         style="width: 100%; max-width: 900px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: pointer;"
+                                         onclick="openLightbox(this)">
+                                    <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Version finale - Code propre et documenté - Cliquer pour agrandir</p>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </article>
+
+                <!-- ACQUISITION 4 : AC4 - Faire des essais et évaluer leurs résultats -->
+                <article class="acquisition-item ds-project-card">
+                    <div class="ds-project-container">
+                        <!-- TITRE -->
+                        <div class="ds-title-section">
+                            <h3 class="ds-title">Tests et validation d'une classe Personne - TP Développement</h3>
+                        </div>
+
+                        <!-- DESCRIPTION -->
+                        <div class="ds-description-section">
+                            <div class="ds-description-content">
+                                <p>
+                                    <strong>Contexte :</strong> Travaux pratiques de développement orienté objet axés sur la validation et les tests d'applications. 
+                                    L'objectif était de créer une classe Personne puis de concevoir et exécuter des tests complets pour valider 
+                                    le bon fonctionnement du code en regard des spécifications.
+                                </p>
+                                <p>
+                                    <strong>Réalisation :</strong> J'ai implémenté une classe Personne puis développé une suite de tests complète 
+                                    permettant de vérifier le comportement des méthodes, la gestion des données et la conformité aux exigences. 
+                                    J'ai analysé les résultats obtenus et validé la correction du code.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Tests développés -->
+                        <div class="ds-images-content">
+                            <h4 style="text-align: center; color: var(--competence-dark); margin-bottom: 1.5rem;">🧪 Tests développés</h4>
+                            <div style="display: flex; justify-content: center; margin-bottom: 2rem;">
+                                <div>
+                                    <img src="../../assets/images/tp7-dev/Test.png" 
+                                         alt="Code des tests" 
+                                         style="width: 100%; max-width: 800px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: pointer;"
+                                         onclick="openLightbox(this)">
+                                    <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Code des tests - Cliquer pour agrandir</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Traces d'exécution -->
+                        <div class="ds-images-content">
+                            <h4 style="text-align: center; color: var(--competence-dark); margin-bottom: 1.5rem;">🔍 Traces d'exécution</h4>
+                            <div class="ds-image-container">
+                                <img src="../../assets/images/tp7-dev/Trace.png" 
+                                     alt="Traces d'exécution des tests" 
+                                     class="ds-diagram-image"
+                                     onclick="openLightbox(this)">
+                                <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Traces d'exécution - Cliquer pour agrandir</p>
+                            </div>
+                        </div>
+
+                        <!-- Données de test -->
+                        <div class="ds-images-section">
+                            <h4 style="text-align: center; color: var(--competence-dark); margin-bottom: 1.5rem;">📋 Données de test</h4>
+
+                            <!-- Liste des personnes -->
+                            <div style="margin-bottom: 2rem;">
+                                <h5 style="color: var(--competence-color); margin-bottom: 1rem;">Liste des personnes testées</h5>
+                                <div style="display: flex; justify-content: center; margin-bottom: 1rem;">
+                                    <div>
+                                        <img src="../../assets/images/tp7-dev/Liste.png" 
+                                             alt="Liste des personnes" 
+                                             style="width: 100%; max-width: 600px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                                        <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Jeu de données pour les tests</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </article>
+
+                <!-- ACQUISITION 5 : AC5 - Développer des interfaces utilisateurs -->
+                <article class="acquisition-item ds-project-card">
+                    <div class="ds-project-container">
+                        <!-- TITRE -->
+                        <div class="ds-title-section">
+                            <h3 class="ds-title">Développement d'interfaces utilisateur - Formulaires HTML avancés</h3>
+                        </div>
+
+                        <!-- DESCRIPTION -->
+                        <div class="ds-description-section">
+                            <div class="ds-description-content">
+                                <p>
+                                    <strong>Contexte :</strong> Cours de développement web HTML5/CSS3 axé sur la création d'interfaces utilisateur 
+                                    modernes et accessibles. L'objectif était de maîtriser la conception de formulaires interactifs respectant 
+                                    les standards web et l'expérience utilisateur.
+                                </p>
+                                <p>
+                                    <strong>Réalisation :</strong> J'ai développé une page de formulaire d'inscription complète intégrant 
+                                    les bonnes pratiques HTML5 : validation native, auto-complétion intelligente, accessibilité, et ergonomie. 
+                                    Le formulaire utilise des attributs spécialisés comme <code>autocomplete="email"</code> pour l'email, 
+                                    <code>autocomplete="given-name"</code> pour le prénom, et des validations avec <code>required</code> et <code>pattern</code>.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Lien vers le projet -->
+                        <div class="ds-images-content">
+                            <div class="ds-pdf-actions" style="text-align: center; margin-bottom: 2rem;">
+                                <a href="../exemple/register.html" 
+                                   target="_blank" 
+                                   class="ds-pdf-button">
+                                    VOIR FORMULAIRE COMPLET
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Interface développée -->
+                        <div class="ds-images-content">
+                            <h4 style="text-align: center; color: var(--competence-dark); margin-bottom: 1.5rem;">🎨 Interface développée</h4>
+                            <div style="display: flex; justify-content: center; margin-bottom: 2rem;">
+                                <div>
+                                    <img src="../../assets/images/html_register/vue.png" 
+                                         alt="Interface du formulaire d'inscription" 
+                                         style="width: 100%; max-width: 900px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: pointer;"
+                                         onclick="openLightbox(this)">
+                                    <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Formulaire d'inscription avec validation HTML5 - Cliquer pour agrandir</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Exemples concrets développés -->
+                        <div class="ds-images-section">
+                            <div style="margin-bottom: 2rem;">
+                                <h5 style="color: var(--competence-color); margin-bottom: 1rem;">Code HTML5 avec validation native</h5>
+                                
+                                <!-- Email avec Bootstrap -->
+                                <div style="background: #f8f9fa; padding: 1rem; border-radius: 6px; margin-bottom: 1rem;">
+                                    <h6 style="color: var(--competence-dark); margin-bottom: 0.5rem;">📧 Champ Email :</h6>
+                                    <code style="display: block; margin-bottom: 0.5rem;">&lt;input type="email" id="email" class="form-control" name="email" placeholder="Entrer votre email" autocomplete="email" required&gt;</code>
+                                    <p style="font-size: 0.85rem; color: #666; margin: 0;">✅ Validation automatique du format email</p>
+                                </div>
+
+                                <!-- Mot de passe sécurisé -->
+                                <div style="background: #f8f9fa; padding: 1rem; border-radius: 6px; margin-bottom: 1rem;">
+                                    <h6 style="color: var(--competence-dark); margin-bottom: 0.5rem;">� Mot de passe :</h6>
+                                    <code style="display: block; margin-bottom: 0.5rem;">&lt;input type="password" id="password" class="form-control" name="password" placeholder="Entrer votre password" autocomplete="new-password" minlength="8" required&gt;</code>
+                                    <p style="font-size: 0.85rem; color: #666; margin: 0;">✅ Longueur minimum 8 caractères</p>
+                                </div>
+
+                                <!-- Date de naissance -->
+                                <div style="background: #f8f9fa; padding: 1rem; border-radius: 6px; margin-bottom: 1rem;">
+                                    <h6 style="color: var(--competence-dark); margin-bottom: 0.5rem;">📅 Date de naissance :</h6>
+                                    <code style="display: block; margin-bottom: 0.5rem;">&lt;input type="date" id="date" class="form-control" name="birthdate" autocomplete="bday" required/&gt;</code>
+                                    <p style="font-size: 0.85rem; color: #666; margin: 0;">✅ Sélecteur de date de naissance</p>
+                                </div>
+
+                                <!-- Sélection multiple -->
+                                <div style="background: #f8f9fa; padding: 1rem; border-radius: 6px; margin-bottom: 1rem;">
+                                    <h6 style="color: var(--competence-dark); margin-bottom: 0.5rem;">� Langages maîtrisés :</h6>
+                                    <code style="display: block; margin-bottom: 0.5rem;">&lt;select id="selectLangageProg" class="form-select" name="languages[]" multiple required&gt;</code>
+                                    <p style="font-size: 0.85rem; color: #666; margin: 0;">✅ Sélection multiple avec validation</p>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ================================ FOOTER ================================ -->
+    <footer class="main-footer">
+        <p>&copy; 2025 HERMILLY Joshua - Portfolio. <a href="../../index.html" class="footer-link">Retour à l'accueil</a></p>
+    </footer>
+</body>
+</html>

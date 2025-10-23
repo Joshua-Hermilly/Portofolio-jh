@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAE S1.03 - Installation d'un poste pour le développement</title>
+    <link rel="stylesheet" href="../../assets/css/main.css">
+    <link rel="stylesheet" href="../../assets/css/projet-sae103.css">
+</head>
+<body class="page-projet-sae103">
+    <!-- ================================ HEADER ================================ -->
+    <header class="main-header">
+        <h1 class="page-title">SAE S1.03 - Installation d'un poste pour le développement</h1>
+        <nav class="main-navigation">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="../../index.html" class="nav-link">Accueil</a></li>
+                <li class="nav-item"><a href="#projet" class="nav-link">Projet</a></li>
+                <li class="nav-item"><a href="#activites" class="nav-link">Activités</a></li>
+                <li class="nav-item"><a href="#technologies" class="nav-link">Technologies</a></li>
+                <li class="nav-item"><a href="#conclusion" class="nav-link">Conclusion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================================ MAIN CONTENT ================================ -->
+    <main class="main-content">
+        <!-- ================================ PROJET SECTION ================================ -->
+        <section id="projet" class="section">
+            <div class="section-container">
+                <h2 class="section-title">Présentation du Projet</h2>
+                
+                <div class="info-note" style="background-color: #f5f8ff; border-left: 4px solid #4a6fa5; padding: 1rem; margin-bottom: 1.5rem;">
+                    <p style="margin: 0;"><strong>Note:</strong> Les images de ce projet sont stockées sur <a href="https://drive.google.com/drive/folders/18iWXU8lrxxHDO8Ca5VBxjnFxXWiCOWOm?usp=sharing" target="_blank">Google Drive</a>. Veuillez vous y référer pour visualiser les captures d'écran des différentes activités.</p>
+                </div>
+                
+                <article class="projet-card">
+                    <div class="card-header">
+                        <h3 class="card-title">🖥️ Installation d'un poste pour le développement</h3>
+                        <div class="card-subtitle">SAE S1.03 - Administration Système</div>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            Cette SAE avait pour objectif l'installation d'un environnement de développement 
+                            Linux (Debian Bullseye) sur un système d'exploitation Windows via virtualisation 
+                            avec l'outil VirtualBox. Ce projet nous a permis de maîtriser les concepts 
+                            fondamentaux d'administration système en suivant une approche structurée 
+                            en 7 activités réparties sur deux jours.
+                        </p>
+                        <p>
+                            L'ensemble des manipulations a été documenté dans un mode opératoire 
+                            détaillé, permettant d'acquérir trois Apprentissages Critiques (AC) du 
+                            programme national :
+                        </p>
+                        <ul>
+                            <li><strong>AC1 :</strong> Identifier les différents composants (matériels et logiciel) d'un système numérique</li>
+                            <li><strong>AC2 :</strong> Utiliser les fonctionnalités de base d'un système multitâches/multi-utilisateurs</li>
+                            <li><strong>AC3 :</strong> Installer et configurer un système d'exploitation et des outils de développement</li>
+                        </ul>
+                        
+                        <div class="tech-tags">
+                            <span class="tech-tag">VirtualBox</span>
+                            <span class="tech-tag">Debian Linux</span>
+                            <span class="tech-tag">Virtualisation</span>
+                            <span class="tech-tag">Administration Système</span>
+                            <span class="tech-tag">Shell Linux</span>
+                        </div>
+                        
+                        <div class="projet-links">
+                            <a href="../../assets/Comp/Sujet/s1.03/Consignes.pdf" target="_blank" class="projet-link">
+                                📄 Consulter le sujet complet
+                            </a>
+                            <a href="../../assets/images/s1-03/mode_operatoire.pdf" target="_blank" class="projet-link secondary">
+                                📝 Rapport d'activités
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projet-card">
+                    <div class="card-header">
+                        <h3 class="card-title">🎯 Contexte et Objectifs</h3>
+                        <div class="card-subtitle">Projet Pédagogique - Semestre 1</div>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            La SAE S1.03 s'inscrit dans le cadre des compétences d'administration système 
+                            du BUT Informatique. L'objectif était d'installer une distribution Linux 
+                            (Debian Bullseye) sur un système hôte Windows via virtualisation, puis de 
+                            configurer et d'administrer ce système.
+                        </p>
+                        <p>
+                            Cette approche a permis de nous familiariser avec Linux dans un environnement 
+                            contrôlé, tout en apprenant les concepts fondamentaux d'administration système
+                            et de virtualisation.
+                        </p>
+                        <ul class="features-list">
+                            <li>Comprendre et mettre en œuvre la virtualisation</li>
+                            <li>Installer et configurer un système d'exploitation Linux</li>
+                            <li>Administrer des utilisateurs et des droits</li>
+                            <li>Gérer le partage de ressources entre systèmes hôte et invité</li>
+                            <li>Configurer des réseaux virtuels et services système</li>
+                            <li>Documenter l'ensemble des manipulations</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================================ ACTIVITÉS SECTION ================================ -->
+        <section id="activites" class="section">
+            <div class="section-container">
+                <h2 class="section-title">Activités Réalisées</h2>
+                <p class="section-intro">
+                    Le projet était structuré en 7 activités progressives, chacune couvrant un aspect 
+                    différent de l'administration système et de la virtualisation.
+                </p>
+                
+                <div class="activity-grid">                    <!-- Activité 0 -->
+                    <article class="activity-card">
+                        <img src="../../assets/images/s1-03/mode_operatoire.pdf" alt="Préparation et Configuration initiale" class="activity-img">
+                        <div class="activity-content">
+                            <h3 class="activity-title"><span class="icon">📋</span> Activité 0: Préparation</h3>
+                            <p class="activity-description">
+                                Introduction à la virtualisation, préparation du système hôte Windows, 
+                                activation des fonctionnalités de virtualisation dans le BIOS/UEFI, et 
+                                récupération des ressources nécessaires.
+                            </p>                            <div class="activity-skills">
+                                <span class="activity-skill">Virtualisation</span>
+                                <span class="activity-skill">Configuration BIOS</span>
+                                <span class="activity-skill">VirtualBox</span>
+                            </div>
+                            <a href="../../assets/images/s1-03/mode_operatoire.pdf#page=6" target="_blank" class="report-link">Voir détails (page 6)</a>
+                            <p class="image-note">Note: Les images sont disponibles dans le dossier Google Drive partagé.</p>
+                        </div>
+                    </article>                    <!-- Activité 1 -->
+                    <article class="activity-card">
+                        <img src="../../assets/images/s1-03/mode_operatoire.pdf" alt="Administration des utilisateurs" class="activity-img">
+                        <div class="activity-content">
+                            <h3 class="activity-title"><span class="icon">👤</span> Activité 1: Compte Root</h3>
+                            <p class="activity-description">
+                                Utilisation du compte administrateur, mise à jour du système,
+                                configuration du clavier en AZERTY, et attribution de droits de 
+                                super-utilisateur à un utilisateur standard.
+                            </p>                            <div class="activity-skills">
+                                <span class="activity-skill">Administration Système</span>
+                                <span class="activity-skill">Gestion utilisateurs</span>
+                                <span class="activity-skill">Configuration</span>
+                            </div>
+                            <a href="../../assets/images/s1-03/mode_operatoire.pdf#page=19" target="_blank" class="report-link">Voir détails (page 19)</a>
+                            <p class="image-note">Note: Les images sont disponibles dans le dossier Google Drive partagé.</p>
+                        </div>
+                    </article>                    <!-- Activité 2 -->
+                    <article class="activity-card">
+                        <img src="../../assets/images/s1-03/mode_operatoire.pdf" alt="Administration du système" class="activity-img">
+                        <div class="activity-content">
+                            <h3 class="activity-title"><span class="icon">⚙️</span> Activité 2: Administration Système</h3>
+                            <p class="activity-description">
+                                Création et gestion d'utilisateurs, installation de paquets, 
+                                configuration d'un environnement de bureau graphique (XFCE4), et 
+                                exploration des outils d'administration système.
+                            </p>                            <div class="activity-skills">
+                                <span class="activity-skill">Gestion de paquets</span>
+                                <span class="activity-skill">Interface graphique</span>
+                                <span class="activity-skill">Commandes système</span>
+                            </div>
+                            <a href="../../assets/images/s1-03/mode_operatoire.pdf#page=31" target="_blank" class="report-link">Voir détails (page 31)</a>
+                            <p class="image-note">Note: Les images sont disponibles dans le dossier Google Drive partagé.</p>
+                        </div>
+                    </article>                    <!-- Activité 3 -->
+                    <article class="activity-card">
+                        <img src="../../assets/images/s1-03/mode_operatoire.pdf" alt="Additions invités" class="activity-img">
+                        <div class="activity-content">
+                            <h3 class="activity-title"><span class="icon">🔄</span> Activité 3: Additions Invités</h3>
+                            <p class="activity-description">
+                                Installation des additions invités pour améliorer l'intégration entre 
+                                les systèmes hôte et invité, permettant le partage de dossiers, 
+                                le copier-coller, et la gestion des périphériques USB.
+                            </p>                            <div class="activity-skills">
+                                <span class="activity-skill">Intégration système</span>
+                                <span class="activity-skill">Partage de ressources</span>
+                                <span class="activity-skill">Périphériques</span>
+                            </div>
+                            <a href="../../assets/images/s1-03/mode_operatoire.pdf#page=42" target="_blank" class="report-link">Voir détails (page 42)</a>
+                            <p class="image-note">Note: Les images sont disponibles dans le dossier Google Drive partagé.</p>
+                        </div>
+                    </article>                    <!-- Activité 4 -->
+                    <article class="activity-card">
+                        <img src="../../assets/images/s1-03/mode_operatoire.pdf" alt="Gestion des périphériques USB" class="activity-img">
+                        <div class="activity-content">
+                            <h3 class="activity-title"><span class="icon">💾</span> Activité 4: Périphériques USB</h3>
+                            <p class="activity-description">
+                                Montage et exploitation de périphériques USB par le système invité, 
+                                formatage et partitionnement d'une clé USB, et utilisation de 
+                                l'outil graphique GParted.
+                            </p>
+                            <div class="activity-skills">
+                                <span class="activity-skill">Partitionnement</span>
+                                <span class="activity-skill">Systèmes de fichiers</span>
+                                <span class="activity-skill">GParted</span>
+                            </div>
+                            <a href="../../assets/images/s1-03/mode_operatoire.pdf#page=56" target="_blank" class="report-link">Voir détails (page 56)</a>
+                            <p class="image-note">Note: Les images sont disponibles dans le dossier Google Drive partagé.</p>
+                        </div>
+                    </article>                    <!-- Activité 5 -->
+                    <article class="activity-card">
+                        <img src="../../assets/images/s1-03/mode_operatoire.pdf" alt="Communication réseau" class="activity-img">
+                        <div class="activity-content">
+                            <h3 class="activity-title"><span class="icon">🌐</span> Activité 5: Réseau Virtuel</h3>
+                            <p class="activity-description">
+                                Configuration du réseau virtuel NAT, redirection de ports, et mise en place 
+                                de communications SSH entre les systèmes hôte et invité, démontrant 
+                                l'accessibilité des services réseau.
+                            </p>                            <div class="activity-skills">
+                                <span class="activity-skill">Réseau NAT</span>
+                                <span class="activity-skill">SSH</span>
+                                <span class="activity-skill">Redirection de ports</span>
+                            </div>
+                            <a href="../../assets/images/s1-03/mode_operatoire.pdf#page=75" target="_blank" class="report-link">Voir détails (page 75)</a>
+                            <p class="image-note">Note: Les images sont disponibles dans le dossier Google Drive partagé.</p>
+                        </div>
+                    </article>                    <!-- Activité 6 -->
+                    <article class="activity-card">
+                        <img src="../../assets/images/s1-03/mode_operatoire.pdf" alt="Installation d'applications" class="activity-img">
+                        <div class="activity-content">
+                            <h3 class="activity-title"><span class="icon">📦</span> Activité 6: Applications et Redimensionnement</h3>
+                            <p class="activity-description">
+                                Redimensionnement du disque virtuel, enrichissement de l'environnement 
+                                graphique avec l'installation d'applications de développement et 
+                                d'outils divers comme Java, Firefox, LibreOffice, etc.
+                            </p>                            <div class="activity-skills">
+                                <span class="activity-skill">Redimensionnement</span>
+                                <span class="activity-skill">Applications</span>
+                                <span class="activity-skill">Java</span>
+                            </div>
+                            <a href="../../assets/images/s1-03/mode_operatoire.pdf#page=90" target="_blank" class="report-link">Voir détails (page 90)</a>
+                            <p class="image-note">Note: Les images sont disponibles dans le dossier Google Drive partagé.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================ TECHNOLOGIES SECTION ================================ -->
+        <section id="technologies" class="section">
+            <div class="section-container">
+                <h2 class="section-title">Technologies et Compétences Acquises</h2>
+                
+                <div class="tech-details">
+                    <h3 class="tech-title">Environnement et Outils</h3>
+                    <div class="tech-list">
+                        <div class="tech-item"><span class="tech-icon">🔧</span> VirtualBox 7.0</div>
+                        <div class="tech-item"><span class="tech-icon">🐧</span> Debian Bullseye (11)</div>
+                        <div class="tech-item"><span class="tech-icon">🖥️</span> Windows 10/11 (hôte)</div>
+                        <div class="tech-item"><span class="tech-icon">📊</span> GParted</div>
+                        <div class="tech-item"><span class="tech-icon">🔐</span> SSH</div>
+                        <div class="tech-item"><span class="tech-icon">🌐</span> Réseau NAT</div>
+                        <div class="tech-item"><span class="tech-icon">⚙️</span> XFCE4</div>
+                        <div class="tech-item"><span class="tech-icon">☕</span> Java 19</div>
+                    </div>
+                </div>
+                
+                <div class="tech-details">
+                    <h3 class="tech-title">Compétences Techniques Développées</h3>
+                    <ul>
+                        <li>Maîtrise des concepts de virtualisation et de leur mise en œuvre</li>
+                        <li>Administration de système Linux (création d'utilisateurs, droits, etc.)</li>
+                        <li>Gestion des paquets et mise à jour du système</li>
+                        <li>Configuration réseau et redirection de ports</li>
+                        <li>Partitionnement et gestion des systèmes de fichiers</li>
+                        <li>Montage et utilisation de périphériques USB</li>
+                        <li>Installation et configuration d'environnements de développement</li>
+                        <li>Maîtrise des commandes shell Linux</li>
+                    </ul>
+                </div>
+
+                <div class="tech-details">
+                    <h3 class="tech-title">Apprentissages Critiques (AC) Validés</h3>
+                    <ul>
+                        <li>
+                            <strong>AC1 :</strong> Identification des composants d'un système numérique
+                            <p>Via l'analyse des caractéristiques matérielles et logicielles du système, l'utilisation d'outils comme lshw, et la compréhension des interactions entre composants.</p>
+                        </li>
+                        <li>
+                            <strong>AC2 :</strong> Utilisation des fonctionnalités d'un système multitâches/multi-utilisateurs
+                            <p>Par la gestion des utilisateurs, des permissions, et l'administration des processus système.</p>
+                        </li>
+                        <li>
+                            <strong>AC3 :</strong> Installation et configuration d'un système d'exploitation et d'outils de développement
+                            <p>Avec l'installation de Debian, la configuration de l'environnement de bureau, et la mise en place d'outils comme Java.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================ CONCLUSION SECTION ================================ -->
+        <section id="conclusion" class="section">
+            <div class="section-container">
+                <h2 class="section-title">Conclusion et Apports</h2>
+                
+                <article class="projet-card">
+                    <div class="card-content">
+                        <p>
+                            Cette SAE m'a permis d'acquérir une expérience pratique précieuse en administration système, 
+                            en particulier dans l'environnement Linux. J'ai développé une compréhension approfondie des 
+                            concepts de virtualisation et de leur application concrète, ce qui constitue une compétence 
+                            essentielle pour tout développeur ou administrateur système.
+                        </p>
+                        
+                        <p>
+                            L'approche progressive en 7 activités a facilité l'assimilation des concepts, 
+                            des plus fondamentaux aux plus avancés. La documentation détaillée de chaque 
+                            étape dans un mode opératoire m'a également permis de développer mes compétences 
+                            en rédaction technique, une aptitude importante dans le domaine informatique.
+                        </p>
+
+                        <p>
+                            Les compétences acquises dans cette SAE sont directement applicables dans de nombreux 
+                            contextes professionnels, notamment pour la mise en place d'environnements de développement, 
+                            le déploiement d'applications, et la gestion de systèmes dans des infrastructures virtualisées.
+                        </p>
+                          <div class="projet-links"> <a href="../../assets/images/s1-03/mode_operatoire.pdf" target="_blank" class="projet-link">
+                                📝 Consulter le rapport complet
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================================ FOOTER ================================ -->
+    <footer class="main-footer">
+        <p>&copy; 2025 HERMILLY Joshua - Portfolio. <a href="../../index.html" class="footer-link">Retour à l'accueil</a></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MateZone - Application de Chat Collaborative</title>
+    <link rel="stylesheet" href="../../assets/css/projet-matezone.css">
+</head>
+<body class="page-projet-matezone">
+    <!-- ================================ HEADER ================================ -->
+    <header class="main-header">
+        <h1 class="page-title">MateZone - Application de Chat Collaborative</h1>
+        <nav class="main-navigation">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="../../index.html" class="nav-link">Accueil</a></li>
+                <li class="nav-item"><a href="#projet" class="nav-link">Projet</a></li>
+                <li class="nav-item"><a href="#fonctionnalites" class="nav-link">Fonctionnalités</a></li>
+                <li class="nav-item"><a href="#technologies" class="nav-link">Technologies</a></li>
+                <li class="nav-item"><a href="#realisations" class="nav-link">Réalisations</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================================ MAIN CONTENT ================================ -->
+    <main class="main-content">
+        <!-- ================================ PROJET SECTION ================================ -->
+        <section id="projet" class="section">
+            <div class="section-container">
+                <h2 class="section-title">Présentation du Projet</h2>
+                
+                <article class="projet-card">
+                    <div class="card-header">
+                        <h3 class="card-title">💬 MateZone - Application de Chat</h3>
+                        <div class="card-subtitle">Projet Universitaire - SAE 2.03</div>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            <strong>MateZone</strong> est une application de messagerie instantanée développée en Java Swing 
+                            dans le cadre de la SAE 2.03. Cette solution collaborative implémente une architecture client-serveur 
+                            robuste avec déploiement Docker pour faciliter la communication en temps réel entre utilisateurs.
+                        </p>
+                        <p>
+                            Le projet met l'accent sur les bonnes pratiques de développement, la sécurité des communications 
+                            et l'expérience utilisateur, offrant à la fois des fonctionnalités de chat public et privé.
+                        </p>
+                        
+                        <div class="tech-tags">
+                            <span class="tech-tag">Java Swing</span>
+                            <span class="tech-tag">Architecture Client-Serveur</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">POO</span>
+                            <span class="tech-tag">Réseau</span>
+                        </div>
+                        
+                        <div class="projet-links">
+                            <a href="https://github.com/M8-Yuriko/docker-sae203" target="_blank" class="projet-link">
+                                📂 Code Source GitHub
+                            </a>
+                            <a href="https://m8-yuriko.github.io/docker-sae203/" target="_blank" class="projet-link secondary">
+                                🌐 Site de Présentation
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projet-card">
+                    <div class="card-header">
+                        <h3 class="card-title">🎯 Contexte et Objectifs</h3>
+                        <div class="card-subtitle">Projet Pédagogique - Semestre 2</div>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            Ce projet s'inscrit dans le cadre de la formation BUT Informatique et vise à développer 
+                            les compétences en programmation orientée objet, architecture logicielle et déploiement d'applications.
+                        </p>
+                        <ul class="features-list">
+                            <li>Développer une application client-serveur complète</li>
+                            <li>Implémenter des interfaces utilisateur intuitives</li>
+                            <li>Gérer la communication réseau et la synchronisation</li>
+                            <li>Containeriser l'application avec Docker</li>
+                            <li>Documenter et présenter le projet</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================================ FONCTIONNALITES SECTION ================================ -->
+        <section id="fonctionnalites" class="section">
+            <div class="section-container">
+                <h2 class="section-title">Fonctionnalités Développées</h2>
+                <p class="section-intro">
+                    MateZone offre une gamme complète de fonctionnalités pour une expérience de messagerie moderne et intuitive.
+                </p>
+                
+                <div class="projet-grid">
+                    <article class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">🔐 Système d'Authentification</h3>
+                            <div class="card-subtitle">Sécurité & Gestion Utilisateurs</div>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                Implémentation d'un système complet de gestion des utilisateurs avec authentification 
+                                sécurisée et création de comptes.
+                            </p>
+                            <ul class="features-list">
+                                <li>Connexion utilisateur avec pseudo/mot de passe</li>
+                                <li>Création de nouveaux comptes</li>
+                                <li>Gestion des sessions utilisateur</li>
+                                <li>Interface de connexion intuitive</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">💬 Chat Global</h3>
+                            <div class="card-subtitle">Messagerie Publique Temps Réel</div>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                Salon de discussion principal permettant à tous les utilisateurs connectés 
+                                de communiquer ensemble en temps réel.
+                            </p>
+                            <ul class="features-list">
+                                <li>Messagerie publique en temps réel</li>
+                                <li>Affichage des messages avec couleurs par utilisateur</li>
+                                <li>Rafraîchissement automatique des messages</li>
+                                <li>Synchronisation avec le serveur</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">📨 Messages Privés</h3>
+                            <div class="card-subtitle">Conversations Privées</div>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                Système de messagerie privée permettant des conversations individuelles 
+                                entre utilisateurs avec historique persistant.
+                            </p>
+                            <ul class="features-list">
+                                <li>Conversations privées entre utilisateurs</li>
+                                <li>Fenêtres dédiées pour chaque conversation</li>
+                                <li>Historique des messages</li>
+                                <li>Génération automatique des fichiers</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================ TECHNOLOGIES SECTION ================================ -->
+        <section id="technologies" class="section">
+            <div class="section-container">
+                <h2 class="section-title">Technologies & Architecture</h2>
+                <p class="section-intro">
+                    Découvrez les technologies utilisées et l'architecture mise en place pour ce projet.
+                </p>
+                
+                <div class="projet-grid-2">
+                    <article class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">⚙️ Stack Technique</h3>
+                            <div class="card-subtitle">Technologies & Frameworks</div>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                Le projet utilise un ensemble de technologies modernes pour garantir 
+                                performance, fiabilité et maintenabilité.
+                            </p>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Java 17</span>
+                                <span class="tech-tag">Swing GUI</span>
+                                <span class="tech-tag">Docker</span>
+                                <span class="tech-tag">Apache Server</span>
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">HTML/CSS</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="projet-card">
+                        <div class="card-header">
+                            <h3 class="card-title">🏗️ Architecture Système</h3>
+                            <div class="card-subtitle">Design Patterns & Structure</div>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                Architecture client-serveur robuste avec séparation des responsabilités 
+                                et gestion des connexions concurrentes.
+                            </p>
+                            <ul class="features-list">
+                                <li>Pattern MVC (Model-View-Controller)</li>
+                                <li>Serveur multi-threadé</li>
+                                <li>Gestion des sockets TCP/IP</li>
+                                <li>Architecture containerisée</li>
+                                <li>Interface graphique</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================ REALISATIONS SECTION ================================ -->
+        <section id="realisations" class="section">
+            <div class="section-container">
+                <h2 class="section-title">Réalisations & Captures</h2>
+                <p class="section-intro">
+                    Explorez les différentes interfaces et fonctionnalités développées pour MateZone.
+                </p>
+                
+                <article class="projet-card">
+                    <div class="card-header">
+                        <h3 class="card-title">📱 Interface Utilisateur</h3>
+                        <div class="card-subtitle">Captures d'écran de l'application</div>
+                    </div>
+                    <div class="card-content">
+                        
+                        <div class="projet-gallery gallery-2">
+                            <div class="gallery-item">
+                                <img src="../../assets/images/matezone/Vue1.png" alt="Interface principale MateZone" loading="lazy">
+                                <div class="gallery-caption">
+                                    <div class="gallery-title">Interface Principale</div>
+                                    <div class="gallery-description">Vue d'ensemble de l'application avec chat global et liste des utilisateurs</div>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <img src="../../assets/images/matezone/Vue2.png" alt="Système de messages privés" loading="lazy">
+                                <div class="gallery-caption">
+                                    <div class="gallery-title">Messages Privés</div>
+                                    <div class="gallery-description">Interface de messagerie privée avec historique des conversations</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projet-card">
+                    <div class="card-header">
+                        <h3 class="card-title">🎯 Compétences Développées</h3>
+                        <div class="card-subtitle">Apprentissages & Savoir-faire</div>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            Ce projet m'a permis de développer de nombreuses compétences techniques 
+                            et de maîtriser des concepts avancés en programmation.
+                        </p>
+                        <ul class="features-list">
+                            <li>Programmation orientée objet avancée</li>
+                            <li>Développement d'interfaces graphiques avec Swing</li>
+                            <li>Programmation réseau et gestion des sockets</li>
+                            <li>Gestion de la concurrence et des threads</li>
+                            <li>Containerisation et déploiement avec Docker</li>
+                            <li>Architecture client-serveur</li>
+                            <li>Gestion de projet et documentation</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    
+    <!-- ================================ FOOTER ================================ -->
+    <footer class="main-footer">
+        <p>&copy; 2025 HERMILLY Joshua - Portfolio. <a href="../../index.html" class="footer-link">Retour à l'accueil</a></p>
+    </footer>
+</body>
+</html>

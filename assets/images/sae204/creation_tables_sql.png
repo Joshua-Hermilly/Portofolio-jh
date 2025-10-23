@@ -1,0 +1,69 @@
+Image saved from attachment showing SQL table creation code:
+-- Table station
+create table station
+(
+    idStation  integer primary key,
+    nomStation varchar(50) not null,
+    altitude   integer     not null check (altitude > 0),
+    pays       varchar(30) not null
+);
+
+-- Table discipline  
+create table discipline
+(
+    idDiscipline integer      primary key,
+    libelle      varchar(20) not null check
+    (
+        libelle in ('Descente', 'Super-G', 'Slalom Géant', 'Slalom', 'Parallèle', 'Combiné')
+    )
+);
+
+-- Table skieur
+create table skieur
+(
+    idSkieur      integer     primary key,
+    nomSkieur     varchar(30) not null,
+    prenomSkieur  varchar(30) not null,
+    nationalite   varchar(30) not null
+);
+
+-- Table competition
+create table competition
+(
+    idCompt         integer     primary key,
+    nomCompetition  varchar(50) not null,
+    dateDebut       date        not null
+);
+
+-- Table qualification
+create table qualification
+(
+    idSkieur      integer,
+    idDiscipline  integer,
+    primary key (idSkieur, idDiscipline),
+    foreign key (idSkieur)     references skieur(idSkieur)     on delete cascade,
+    foreign key (idDiscipline) references discipline(idDiscipline) on delete cascade
+);
+
+-- Table lieu
+create table lieu
+(
+    idCompt     integer,
+    idStation   integer,
+    primary key (idCompt, idStation),
+    foreign key (idCompt)   references competition(idCompt)   on delete cascade,
+    foreign key (idStation) references station(idStation)     on delete cascade
+);
+
+-- Table classement
+create table classement
+(
+    idCompt       integer,
+    idSkieur      integer,
+    idDiscipline  integer,
+    rang          integer not null check (rang > 0),
+    primary key (idCompt, idSkieur, idDiscipline),
+    foreign key (idCompt)     references competition(idCompt)     on delete cascade,
+    foreign key (idSkieur)    references skieur(idSkieur)        on delete cascade,
+    foreign key (idDiscipline) references discipline(idDiscipline) on delete cascade
+);
